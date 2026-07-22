@@ -1,0 +1,35 @@
+{
+    "schemaVersion": 1,
+    "id": "reel-mod",
+    "version": "${version}",
+    "name": "Reel",
+    "description": "Streams a video URL into your world by piping ffmpeg output onto an in-game player screen.",
+    "authors": [
+        "Kohan Mathers"
+    ],
+    "contact": {
+        "homepage": "https://github.com/kohanmathers/reel",
+        "sources": "https://github.com/kohanmathers/reel",
+        "issues": "https://github.com/kohanmathers/reel/issues"
+    },
+    "license": "MIT",
+    "icon": "assets/reel-mod/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "me.kmathers.reel.Reel"
+            ],
+        "client": [
+            "me.kmathers.reel.client.ReelClient"
+        ]
+    },
+    "mixins": [
+        "reel-mod.client.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": "~26.2",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
